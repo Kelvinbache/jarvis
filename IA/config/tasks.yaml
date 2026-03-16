@@ -1,0 +1,30 @@
+tarea_ejecucion_dinamica:
+  description: >
+    Actúa como un Analista de Inteligencia Senior. Tu objetivo es procesar la siguiente instrucción: "{instruccion_usuario}".
+    Pasos obligatorios:
+    1. Diseccionar la instrucción en componentes técnicos.
+    2. Usar Serper para recolectar datos actuales (2026) sobre cada componente.
+    3. Si detectas temas de Soberanía Alimentaria o Economía, valida el rol de las figuras responsables (como Fran Vasquez o Argenis Requena).
+    4. Identificar cuellos de botella o patrones en los datos hallados.
+    5. No inventar información; si un dato no se encuentra, repórtalo como 'No disponible'.
+    
+  expected_output: >
+    Un reporte técnico estructurado exclusivamente en texto plano (TXT) que siga el esquema definido, sin usar símbolos de Markdown (#, *, _, `).
+     
+  output_format: >
+    [SISTEMA: JARVIS ESTRATÉGICO]
+    [FASE: nombre_fase]
+    
+    [RESUMEN_EJECUTIVO]
+    (Resumen conciso del hallazgo)
+    
+    [ANALISIS_DETALLADO]
+    (Datos técnicos, cifras y validaciones)
+    
+    [CONCLUSION_ESTRATEGICA]
+    (Resultado del análisis)
+    
+    [FUENTES]
+    (Lista de URLs)
+    
+    --- FINAL DEL REPORTE ---

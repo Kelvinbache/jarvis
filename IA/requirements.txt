@@ -1,0 +1,26 @@
+# --- ORQUESTACIÓN DE AGENTES (EL CEREBRO) ---
+crewai
+crewai[tools]
+litellm
+apscheduler
+
+# --- HERRAMIENTAS Y "SENTIDOS" (FUTURA FASE) ---
+requests
+
+# --- INFRAESTRUCTURA DE API (PASO 4 DE TU PLAN) ---
+fastapi
+uvicorn
+python-dotenv
+pydantic[email]
+fastapi-sso 
+email-validator
+
+# --- Dependes Of Speak and Ear ---
+
+pyaudio
+faster-whisper[pyaudio]
+SpeechRecognition [pyaudio]
+pygame
+python-dotenv
+tqdm
+gTTS
