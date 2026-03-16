@@ -1,6 +1,5 @@
 # .gitignore
 .env
-voice/.env
 agent/.env
 **/__pycache__/
 output/

@@ -1,5 +1,0 @@
-pyaudio
-faster-whisper[pyaudio]
-SpeechRecognition [pyaudio]
-python-dotenv
-tqdm
